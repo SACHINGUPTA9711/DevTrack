@@ -16,7 +16,7 @@ const issueSchema = new mongoose.Schema(
         },
         dueDate:{type: Date},
         project:{type:mongoose.Schema.Types.ObjectId, ref:'Project',requied:true},
-        createBy:{type:mongoose.Schema.Types.ObjectId, ref:'User', required: true},
+        createdBy:{type:mongoose.Schema.Types.ObjectId, ref:'User', required: true},
     },
     {timestamps:true}
 );
